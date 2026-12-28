@@ -1,0 +1,21 @@
+{
+  "id": "rpg-bridge-lab",
+  "title": "RPG BRIDGE - Laboratorio",
+  "description": "Previa de teste: somente leitura de status sintetico em laboratorio autorizado.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "Vox & Echo Productions"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "main.mjs"
+  ],
+  "url": "https://github.com/voxechooficial-max/rpg-bridge",
+  "manifest": "https://raw.githubusercontent.com/voxechooficial-max/rpg-bridge/main/module.json",
+  "download": "https://raw.githubusercontent.com/voxechooficial-max/rpg-bridge/main/rpg-bridge-lab-v0.2.0.zip"
+}
